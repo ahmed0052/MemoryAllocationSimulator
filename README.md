@@ -1,25 +1,25 @@
-# 🧠 Memory Allocation Simulator
+#  Memory Allocation Simulator
 
 > A desktop application that simulates **memory allocation using segmentation** with support for both **First‑Fit** and **Best‑Fit** allocation algorithms.  
 > Built with **Java** and **JavaFX** – visualizes memory layout in real time.
 
 ---
 
-## ✨ Features
+##  Features
 
-- ✅ Segmentation‑based memory management  
-- ✅ **First‑Fit** allocation algorithm  
-- ✅ **Best‑Fit** allocation algorithm  
-- ✅ Dynamic process allocation and deallocation  
-- ✅ Automatic **hole merging** after deallocation  
-- ✅ Real‑time **memory layout visualization**  
-- ✅ Allocated partitions table  
-- ✅ Free holes table  
-- ✅ Segment tables for each process  
+-  Segmentation‑based memory management  
+-  **First‑Fit** allocation algorithm  
+-  **Best‑Fit** allocation algorithm  
+-  Dynamic process allocation and deallocation  
+-  Automatic **hole merging** after deallocation  
+-  Real‑time **memory layout visualization**  
+-  Allocated partitions table  
+-  Free holes table  
+-  Segment tables for each process  
 
 ---
 
-## 🛠️ Technologies Used
+##  Technologies Used
 
 - **Java** (core logic)  
 - **JavaFX** (GUI, canvas, tables)  
@@ -27,7 +27,7 @@
 
 ---
 
-## 🧠 How the Application Works
+##  How the Application Works
 
 The simulator mimics how operating systems manage memory using **segmentation**.  
 Each process consists of multiple segments, for example:
@@ -46,9 +46,9 @@ The simulator allocates each segment into available memory **holes** according t
 
 ---
 
-## 📊 Allocation Algorithms Explained
+##  Allocation Algorithms Explained
 
-### 🔹 First‑Fit Algorithm
+### - First‑Fit Algorithm
 
 Allocates a segment in the **first** hole that is large enough to fit it.
 
@@ -59,15 +59,15 @@ Allocates a segment in the **first** hole that is large enough to fit it.
 4. Reduce the remaining hole size (or remove it if fully used).
 
 **Advantages**  
-⚡ Fast allocation  
-📦 Simple implementation  
+ Fast allocation  
+ Simple implementation  
 
 **Disadvantages**  
-🐜 May create many small holes near the beginning of memory (external fragmentation)
+ May create many small holes near the beginning of memory (external fragmentation)
 
 ---
 
-### 🔹 Best‑Fit Algorithm
+### - Best‑Fit Algorithm
 
 Allocates a segment in the **smallest** hole that can fit it.
 
@@ -78,14 +78,14 @@ Allocates a segment in the **smallest** hole that can fit it.
 4. Update the remaining free space.
 
 **Advantages**  
-🎯 Reduces wasted memory space  
+ Reduces wasted memory space  
 
 **Disadvantages**  
-🐢 Slower than First‑Fit because it searches all holes  
+ Slower than First‑Fit because it searches all holes  
 
 ---
 
-## 🧪 Application Workflow (Step‑by‑Step)
+##  Application Workflow (Step‑by‑Step)
 
 ### Step 1 — Select Allocation Algorithm
 At the **top‑right** of the window, choose:
@@ -127,12 +127,12 @@ Stack → 100 KB
 After adding all segments, click **`Allocate Process`**.  
 The selected algorithm attempts to place every segment.
 
-#### ✅ Successful Allocation
+####  Successful Allocation
 - Memory layout updates  
 - Allocated partitions table updates  
 - Segment table updates  
 
-#### ❌ Failed Allocation
+####  Failed Allocation
 If **one or more segments cannot fit** into any hole:
 - The allocation is rejected entirely.  
 - An error message appears: *“Process does not fit”*.
@@ -152,7 +152,7 @@ To remove a process:
 
 ---
 
-## 🖥️ Memory Visualization (Left Panel)
+##  Memory Visualization (Left Panel)
 
 The left panel shows a **coloured memory bar**:
 
@@ -166,7 +166,7 @@ The visualization updates **after every** allocation or deallocation.
 
 ---
 
-## 📋 Tables Included
+##  Tables Included
 
 ### 1. Allocated Partitions Table
 Displays:
@@ -186,7 +186,7 @@ Shows segment information for every allocated process.
 
 ---
 
-## 🧪 Example Scenario
+##  Example Scenario
 
 1. Select **First‑Fit** algorithm.  
 2. Add initial holes: e.g., `Start 0, Size 200`.  
@@ -202,9 +202,9 @@ Shows segment information for every allocated process.
 
 ---
 
-## 🖥️ How to Run the Application
+##  How to Run the Application
 
-> ⚠️ **System Requirement for the `.jar` file:**  
+>  **System Requirement for the `.jar` file:**  
 > You must have **Java Runtime Environment (JRE) version 17 or higher** installed on your machine.  
 > The `.exe` file includes its own Java runtime and does **not** require a separate JRE.
 
